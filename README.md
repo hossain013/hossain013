@@ -1,6 +1,6 @@
 <img src="./assets/hossain_header.svg" width="100%" alt="Md Delower Hossain — AI for medicine. Models that design. Evidence that decides."/>
 
-<h3 align="center">PhD Candidate · AI Researcher · Computational Drug Discovery</h3>
+<h3 align="center">PhD Candidate · AI-Enabled Novel Medicine Design and Drug Discovery</h3>
 
 <p align="center">University of Alabama at Birmingham · Computer Science / Biomedical Informatics and Data Science</p>
 
@@ -11,7 +11,7 @@
 **At a glance**
 
 - **Currently:** doctoral research on AI systems that design and evaluate candidate medicines in silico — antibodies and small molecules
-- **Focus:** paired antibody language models · molecular generative models · chemoinformatics & bioinformatics · multi-agent research systems
+- **Focus:** AI-enabled novel medicine design and drug discovery · paired antibody language models · molecular generative models · chemoinformatics & bioinformatics · multi-agent research systems
 - **Standard:** every computational claim is validated stage by stage against measured or physics-based evidence before it is reported
 - **Open to:** research collaboration in AI-driven drug discovery and computational biology
 
@@ -52,7 +52,7 @@
 | Group | Areas |
 |---|---|
 | Methods | Language models · neuro-symbolic AI (Logic Tensor Networks) · generative design · chemoinformatics · bioinformatics · multi-agent system architecture & design · ML benchmarking |
-| Domains | AI-enabled oncology drug design · antibody engineering · ADC & bispecific design · novel chemistry & small-molecule design · peptide design · nucleic acid medicine · antibiotic discovery · AI-enabled vaccine design · toxicity prediction · multi-target design |
+| Domains | AI-enabled novel medicine design and drug discovery · AI-enabled oncology drug design · antibody engineering · ADC & bispecific design · novel chemistry & small-molecule design · peptide design · nucleic acid medicine · antibiotic discovery · AI-enabled vaccine design · toxicity prediction · multi-target design |
 | Infrastructure | PyTorch · Hugging Face · RDKit · AlphaFold / Boltz · HADDOCK · PyRosetta · SLURM / HPC · Kaggle |
 
 <details>
