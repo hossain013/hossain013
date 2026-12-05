@@ -2,7 +2,7 @@
 
 <h3 align="center">PhD Candidate · AI-Enabled Novel Medicine Design and Drug Discovery</h3>
 
-<p align="center"><b>Computational Medicinal Chemistry · Computational Antibody Scientist</b></p>
+<p align="center"><b>Computational Medicinal Chemistry · Computational Antibody Scientist · Nucleoside Analogue Drug Development</b></p>
 
 <p align="center">University of Alabama at Birmingham · Computer Science / Biomedical Informatics and Data Science</p>
 
@@ -13,7 +13,7 @@
 **At a glance**
 
 - **Currently:** doctoral research on AI systems that design and evaluate candidate medicines in silico — antibodies and small molecules
-- **Focus:** computational medicinal chemistry · computational antibody science · AI-enabled novel medicine design and drug discovery · paired antibody language models · molecular generative models · chemoinformatics & bioinformatics · multi-agent research systems
+- **Focus:** computational medicinal chemistry · computational antibody science · nucleoside analogue drug development · nucleic acid-based medicine · AI-enabled novel medicine design and drug discovery · paired antibody language models · molecular generative models · chemoinformatics & bioinformatics · multi-agent research systems
 - **Standard:** every computational claim is validated stage by stage against measured or physics-based evidence before it is reported
 - **Open to:** research collaboration in AI-driven drug discovery and computational biology
 
